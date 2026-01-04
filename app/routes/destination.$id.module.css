@@ -1,0 +1,244 @@
+.container {
+  min-height: calc(100vh - 80px);
+  padding: var(--space-6) var(--space-5);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero {
+  margin-bottom: var(--space-7);
+}
+
+.heroImage {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: var(--radius-4);
+  margin-bottom: var(--space-5);
+}
+
+.title {
+  font-size: var(--font-size-fluid-2);
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-2) 0;
+  line-height: 1.2;
+}
+
+.country {
+  font-size: var(--font-size-2);
+  color: var(--color-neutral-10);
+  margin: 0 0 var(--space-4) 0;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.tag {
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--color-accent-secondary);
+  color: white;
+  font-size: var(--font-size-0);
+  border-radius: var(--radius-2);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.section {
+  background: white;
+  border-radius: var(--radius-4);
+  padding: var(--space-6);
+  margin-bottom: var(--space-5);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.sectionTitle {
+  font-size: var(--font-size-3);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-4) 0;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.listItem {
+  font-size: var(--font-size-1);
+  color: var(--color-neutral-11);
+  line-height: 1.6;
+  padding-left: var(--space-4);
+  position: relative;
+}
+
+.listItem::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--color-accent-primary);
+  font-weight: 700;
+  font-size: var(--font-size-2);
+}
+
+.tradeOffItem::before {
+  color: var(--color-accent-secondary);
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-4);
+}
+
+.infoItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.infoLabel {
+  font-size: var(--font-size-0);
+  color: var(--color-neutral-10);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.infoValue {
+  font-size: var(--font-size-2);
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.monthsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.month {
+  padding: var(--space-1) var(--space-3);
+  background-color: var(--color-neutral-3);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-0);
+  border-radius: var(--radius-2);
+  font-weight: 500;
+}
+
+.routes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.route {
+  padding: var(--space-4);
+  background-color: var(--color-neutral-2);
+  border-radius: var(--radius-3);
+}
+
+.routeHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-2);
+}
+
+.routeFrom {
+  font-size: var(--font-size-2);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.routeMode {
+  font-size: var(--font-size-0);
+  color: var(--color-accent-secondary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.routeDuration {
+  font-size: var(--font-size-1);
+  color: var(--color-neutral-10);
+  margin-bottom: var(--space-2);
+  font-weight: 500;
+}
+
+.routeNote {
+  font-size: var(--font-size-1);
+  color: var(--color-neutral-11);
+  line-height: 1.5;
+}
+
+.mapPlaceholder {
+  width: 100%;
+  height: 400px;
+  background-color: var(--color-neutral-3);
+  border-radius: var(--radius-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-neutral-10);
+  font-size: var(--font-size-2);
+  font-weight: 500;
+}
+
+.helpSection {
+  background: linear-gradient(135deg, var(--color-accent-primary) 0%, var(--color-accent-secondary) 100%);
+  color: white;
+  text-align: center;
+}
+
+.helpTitle {
+  color: white;
+}
+
+.helpText {
+  font-size: var(--font-size-1);
+  line-height: 1.6;
+  margin-bottom: var(--space-4);
+  opacity: 0.95;
+}
+
+.helpButton {
+  background-color: white;
+  color: var(--color-accent-primary);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: var(--space-5) var(--space-4);
+  }
+
+  .heroImage {
+    height: 250px;
+  }
+
+  .section {
+    padding: var(--space-4);
+  }
+
+  .title {
+    font-size: var(--font-size-4);
+  }
+
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .mapPlaceholder {
+    height: 300px;
+  }
+}
